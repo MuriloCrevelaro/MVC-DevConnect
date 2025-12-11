@@ -1,0 +1,151 @@
+    <h1> Tela Feed - DevConnect </h1>
+
+    <link rel="stylesheet" href="~/css/feed.css" asp-append-version="true" />
+
+    <div class="sim">
+        <header id="Cabeçalho">
+            <nav>
+                <a id="Logo-desktop" asp-controller="Home" asp-action="Index">
+                    <img src="/images/DevConnect.svg" alt="Logo da empresa DevConnect">
+                </a>
+                <a id="Logo-mobile" asp-controller="Home" asp-action="Index">
+                    <img src="/images/DevCon - Logo(Resumida).svg" alt="Logo da empresa DevConnect">
+                </a>
+                <div class="cabeçalho-acoes">
+                    <a href="/feed.html"> <img src="/images/Vector - Lupa.svg" alt="Icone da Lupa"></a>
+                    <a asp-controller="Feed" asp-action="Index"><img src="/images/Vector - Casa.svg" alt="Icone da Casinha"></a>
+                    <a asp-controller="Usuario" asp-action="Index"> <img id="foto-perfil" src="/images/bocchi.webp" alt="Foto de perfil"></a>
+                </div>
+            </nav>
+        </header>
+    </div>
+    <main>
+        <div>
+            <section id="story" class="estilo-formulario">
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="Imgem de perfil do usuario">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+                <article class="card-story">
+                    <a href="#">
+                        <img src="/images/authentic.jpg" alt="imagem do perfil de outra pessoa">
+                        Games_Autenticos
+                    </a>
+                </article>
+            </section>
+
+            <section id="cadastro-publi" class="formulario">
+                <h2> Publicação </h2>
+                <form action="">
+                    <textarea name="" id="caixa" placeholder="Digite a descrição do post..."></textarea>
+                    <footer id="alinhamento">
+                        <div>
+                            <label for="campo-upload" id="texto-campo-upload"> Faça o upload de uma imagem aqui...
+                            </label>
+                            <input type="file" name="" id="campo-upload">
+                        </div>
+                        <button type="submit" class="botão-azul"> Postar </button>
+                    </footer>
+                </form> 
+            </section>
+
+            <article id="fundo-do-post">
+                <section id="post-corpo">
+                    <img id="perfil-post" src="/images/authentic.jpg"><a asp-controller="Usuario" asp-action="Perfil"> Games_Autenticos
+                    </a>
+                    <figure>
+                        <img src="" alt="Seria a imagem de verificado">
+                    </figure>
+                </section>
+                <figcaption class="descricao-publicacao">
+
+                </figcaption>
+                <img src="/images/lagrimas-MASCULINAS_image.webp" id="imagem-post" alt="post de outro usuario">
+                <img src="/images/Vector - coração.svg" id="acoes" alt=" imagem de coração (curtida)">
+                <img src="/images/Vector - Balão.svg" id="acoes" alt=" imagem de balão de fala (emojis)">
+                <div id="acoes-texto">
+                    <p> 150 curtidas</p>
+                    <div id="linha">
+                        <p> Games_Autenticos </p>
+                        <p id="comentarios"> Tempos bons que não voltam</p>
+                    </div>
+                    <button id="comentarios-t"> Ver todos os comentarios </button>
+                </div>
+
+            </article>
+        </div>
+    </main>

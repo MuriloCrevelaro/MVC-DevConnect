@@ -1,0 +1,71 @@
+<h1> Perfil de Perfil </h1>
+
+
+    <link rel="stylesheet" href="~/css/perfil.css" asp-append-version="true" />
+
+    <div class="sim">
+        <header id="Cabeçalho">
+            <nav>
+                <a id="Logo-desktop" asp-controller="Feed" asp-action="Index">
+                    <img src="../images/DevConnect.svg" alt="Logo da empresa DevConnect">
+                </a>
+                <a id="Logo-mobile" asp-controller="Feed" asp-action="Index">
+                    <img src="../images/DevCon - Logo(Resumida).svg" alt="Logo da empresa DevConnect">
+                </a>
+                <div class="cabeçalho-acoes">
+                    <a href="./perfil.html"> <img src="../images/Vector - Lupa.svg" alt="Icone da Lupa"></a>
+                    <a asp-controller="Feed" asp-action="Index"><img src="../images/Vector - Casa.svg" href="../Pages/feed.html" alt="Icone da Casinha"></a>
+                    <a asp-controller="Usuario" asp-action="Perfil"> <img id="foto-perfil" src="../images/Alanzoka.jpg" alt="Foto de perfil"></a>
+                </div>
+            </nav>
+        </header>
+    </div>
+
+    <main>
+        <div>
+            <article id="info">
+                <img id="perfil-foto" src="../images/Alanzoka.jpg" alt=" Imagem de perfil">
+                <section class="perfil">    
+                    <h2> Nossa_Velho </h2>
+
+                    <div class="n">
+                        
+                        <p> 3 publicações </p>
+                        <p> 128 Seguindo</p>
+                        <p> 214 Seguidores</p>
+                    </div>
+                    <div class="n">
+                        <p id="nome"> Alan Ferreira </p>
+                        <span> Editar Perfil </span>
+                        <span> Sair </span>
+                    </div>
+                </section>
+            </article>
+            <article id="publicacao">
+                <img id="velha" src="../images/Vector - jogo da velha.svg" alt="">
+                <p> Publicações </p>
+            </article>
+
+            <section id="publicacoes">
+                <!-- POST -->
+                <article class="card-publi">
+                    <section class="card-publi-cabecalho">
+                        <img id="perfil-post" src="../images/Alanzoka.jpg">
+                        <a asp-controller="Usuario" asp-action="Perfil">
+                            Nossa_Velho
+                        </a>
+                        <img src="" alt="Seria a imagem de verificado">
+                    </section>
+
+                    <p class = descricao>Podem me ajudar a arromar o PC</p>
+
+                    <div class="interacoes">
+                        <img src="../images/Vector - coração.svg" id="acoes" alt=" imagem de coração (curtida)">
+                        <img src="../images/Vector - Balão.svg" id="acoes" alt=" imagem de balão de fala (emojis)">
+                    </div>  
+                        <p class="curtidas"> 150 curtidas</p>
+                </article>
+
+            </section>
+        </div>
+    </main>

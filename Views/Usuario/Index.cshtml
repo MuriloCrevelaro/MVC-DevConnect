@@ -1,0 +1,57 @@
+@model DevConnect.Models.TbUsuario
+
+<h1> Tela principal cadastro/usuario </h1>
+
+<link rel="stylesheet" href="~/css/cadastro.css" asp-append-version="true" />
+
+@* Executa os tudo quando o script estiver carregado *@
+<script defer>
+    const usuarioNovoCadastrado = "@ViewBag.UsuarioNovoCadastrado";
+    if(usuarioNovoCadastrado == "Nao cadastrado"){
+        alert("Usuario nao cadastrado! Tente novamente")
+    }
+</script>
+
+<main>
+    <div>
+        <!-- formulario -->
+        <form asp-action="Index" asp-controller="Usuario" id="formulario" class="estilo-formulario"
+            enctype="multipart/form-data">
+            <img src="../images/DevConnect.svg">
+            <p> Cadastre-se para a comunidade exclusiva de desenvolvedores(as). </p>
+            <div>
+                <label for=""> Nome Sobrenome: </label>
+                <input type="text" asp-for="NomeCompleto">
+            </div>
+            <div>
+                <label for=""> Nome do usuário: </label>
+                <input type="text" asp-for="NomeDeUsuario">
+            </div>
+            <div>
+                <label for=""> E-mail: </label>
+                <input type="email" asp-for="Email">
+            </div>
+            <div>
+                <label for=""> Senha do usuario: </label>
+                <input type="password" asp-for="Senha">
+            </div>
+            <div>
+                <label for="campo-upload" id="texto-campo-upload"> Faça o upload de uma imagem aqui: </label>
+                <input type="file" name="imagem" id="campo-upload">
+            </div>
+
+
+            <section>
+                 <button type="submit" class="botao-azul"> <a href="#"> 
+                        Cadastre-se </a> </button>
+                <p id="letrinhas">Ao se cadastrar você concorda com nossos
+                    Termos, Politica de Dados e Politica de Cookies</p>
+            </section>
+        </form>
+
+        <section id="cadastro" class="estilo-cadastro">
+            <p> Já tem uma conta? <a asp-controller="Home" asp-action="Index"> Conecte-se </a> </p>
+        </section>
+
+    </div>
+</main>

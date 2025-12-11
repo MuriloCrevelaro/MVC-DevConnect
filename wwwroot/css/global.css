@@ -1,0 +1,170 @@
+/* Você importa a fonte vindo do google(se o google cair você não vai conseguir usar a fonte) */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+:root {
+    --cor-preto: #000000;
+    --cor-branco: #fff;
+    --cor-laranja: #CF8F4A;
+    --cor-laranja-claro: #fff1e2;
+    --cor-azul-esverdeado: #4EA8B1;
+    --cor-verde-mato: #58A18D;
+    --cor-roxo: #6852AD;
+    --cor-roxo-escuro: #5437aa;
+    --cor-cinsa: #f8f8f8;
+    --cor-cinsa2: #999;
+    --cor-azul: #5f9efd;
+    --cor-azul-escuro: #26426c;
+
+    --borda: 2px solid var(--cor-preto);
+    --borda2: 2px solid var(--cor-azul-escuro);
+    --borda-arredondada: 10px;
+
+    
+    --tamanho-fonte: 20px;
+    --tamanho-fonte-lg: 25px;
+    --tamanho-fonte-md: 16px;
+    --tamanho-fonte-sm: 14px;
+}
+
+/* Você salva a fonte no seu site(o seu site vai ter essa fonte não vai presisar de nada) */
+@font-face {
+    font-family: Lora;
+    src: url(../fonts/Lora/Lora-Italic-VariableFont_wght.ttf),
+        url(../fonts/Lora/Lora-VariableFont_wght.ttf)
+}
+
+ @font-face {
+    font-family: BebasNeue;
+    src: url(../fonts/Bebas_Neue/BebasNeue-Regular.ttf);
+}  
+
+/* Seletor global */
+* {
+    font-family: "Lora", serif;
+    /* font-family: Bebas_Neue; */
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* O valor total do tamanho do elemento conta tanto com espaço interno e as bordas */
+}
+
+body {
+    background-color: var(--cor-laranja-claro);
+}
+
+h1 {
+    position: absolute;
+    z-index: -1;
+    opacity: 0;
+}
+
+/* formulario */
+
+.estilo-formulario {
+    border: var(--borda);
+    width: 100%;
+    /* max-width: 1440; */
+    background-color: var(--cor-branco);
+}
+
+input {
+    width: 100%;
+    height: 35px;
+    border: var(--borda);
+    background-color: var(--cor-laranja);
+}
+
+#campo-upload{
+    display: none;
+}
+
+#texto-upload{
+    display: inline-block;
+    background-color: var(--cor-roxo);
+    border-radius: var(--borda-arredondada);
+    width: 100%;
+    padding: 10px;
+    height: 35px;
+    text-align: center;
+}
+
+.sim{
+    background: linear-gradient(to left, #4EA8B1 0%, #CF8F4A 100%); /* Gradiente de verde para azul */
+    width: 100%;
+    padding: 3px;
+}
+
+/* Cabeçalho */
+#Cabeçalho {
+    /* vw pega o valor da janela */
+    width: 100%;
+    height: 80px;
+    /* Tem que ter a largura junto para ter o background-color funcionandxxo */
+    /* background-color: #ffeed7; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+
+    background: #fff; /* Fundo preto para o conteúdo */
+
+}
+
+#Cabeçalho>nav {
+    /* background-color: #FFF1E2; */
+    width: 85%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+
+.cabeçalho-acoes {
+    /* background-color: #FFF1E2; */
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cabeçalho-acoes>a {
+    display: flex;
+    align-items: center;
+}
+
+#Logo-mobile {
+    /* remove a exibição da imagem */
+    display: none;
+}
+
+#foto-perfil {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    /* Redimenciona a foto */
+    object-position: center;
+    border-radius: 50%;
+}
+
+
+#perfil-post{
+    display: flex;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    gap: 100px;
+}
+
+/* REPONSIVO */
+@media only screen and (max-width: 485px) {
+    #Logo-mobile {
+        display: initial;
+    }
+
+    #Logo-desktop {
+        display: none;
+    }
+}

@@ -1,0 +1,48 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+    <link rel="stylesheet" href="~/css/login.css" asp-append-version="true" />
+
+    <script defer>
+        const usuarioNovoCadastrado = "@TempData[key: "UsuarioNovoCadastrado"]";
+        if(usuarioNovoCadastrado == "Cadastrado"){
+            alert("Usuario cadastrado com sucesso!")
+        }
+    </script>
+
+    <h1> Tela principal login </h1>
+    <main>
+        <div>
+                <!-- formulario -->
+                <form id="formulario" class="estilo-formulario">
+                    <img src="../images/DevConnect.svg">
+                    <div>
+                        <label for=""> Nome do usuário: </label>
+                        <input type="text" name="" id="">
+                    </div>
+                    <div>
+                        <label for=""> Senha do usuario: </label>
+                        <input type="password" name="" id="">
+                    </div>
+                    
+                    <!-- <button type="reset"> Limpar </button> -->
+                    <button type="submit" class="botão-azul" asp-controller="Feed" asp-action="Index"> Entrar </button>
+                    <p> ou </p>
+                    <a href="https://www.youtube.com/watch?v=G_V0NosdsOE"> Esquaceu a senha? </a>
+                </form>
+                <!-- Seção cadastro -->
+                <section id="cadastro" class="estilo-cadastro">
+                    <p> Não tem uma conta <a asp-controller="Usuario" asp-action="Index"> Cadastre-se </a> </p>
+                </section>
+
+                <p class="informação"> Obtenha o aplicativo </p>
+
+                <!-- Seção instalação -->
+                <section id="instalação">
+                    <img src="../images/app-store.svg" alt="Logo do app-store">
+                    <img src="../images/google-play.svg" alt="logo do google-play">
+                </section>
+
+        </div>
+    </main>
