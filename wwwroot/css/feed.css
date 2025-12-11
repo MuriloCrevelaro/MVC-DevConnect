@@ -46,6 +46,14 @@ main {
     text-decoration: none;
 }
 
+.descricao{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height:150px;
+    font-size: 30px;
+}
+
 main > div {
     width: 100%;
     background-color:#FFF1E2;
@@ -201,43 +209,3 @@ a{
     justify-content: space-between;
     align-items: center;
 }
-/* 
-display: flex;
-flex-direction: column;
-gap: 20px; */
-
-
-/* 
-#comentarios > img{
-    width: 40px;
-    height: 40px;
-    object-fit: cover;
-    /* Redimenciona a foto 
-    object-position: center;
-    border-radius: 50%;
-} */
-
-/* como a Alexia fez */
-
-/* #descricao-publicacao{
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    font-size: var(--tamanho-fonte-sm);
-    paddin: 0px 3% 
-    O zero px é para não juntar com com os outros 15 do outro e os 3% é para é para ter um diametro geral 
-}
-
-#descricao-publicacao{
-    font-size: var(--tamanho-fonte-sm);
-    font-weight: 87px;
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    order:1;
-} 
-
-#descricao-publicacao > button{
-    border: none;
-    background-color: transparent;
-}*/
